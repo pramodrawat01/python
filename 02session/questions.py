@@ -177,12 +177,15 @@
 #     print(i)
 
 
-# curr_population = 10000
-
-# for i in range(10, 0 , -1) : 
-#     print ( i , "th year - " , int(curr_population))
-#     curr_population = curr_population - 0.1*curr_population
-
+curr_population = 10000
+for i in range(10, 0 , -1) : 
+    print ( i , "th year - " , int(curr_population))
+    curr_population = curr_population / 1.1
 
 
 
+# for i in range(1, 5, 2):
+#     print(i)
+
+# for i in [2,3,5,6] : 
+#     print(i)

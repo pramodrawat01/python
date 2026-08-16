@@ -3,7 +3,7 @@
 # print(True)
 # print("hij", 'h', 1, 1.1, True)
 #we can costimise the print fuction as well with some values
-# print('hii', 'hii', sep="-")
+print('hii', 'hii', sep="-")
 # print("hii", end="tito")
 
 #data types in python
@@ -44,33 +44,33 @@
 # print(mixed_stirng)
 
 # print(1e308)
-type(8)
+# type(8)
 
-name = "shyam"
-type(name)
-print(name) 
-name = 9
-print(name)
+# name = "shyam"
+# type(name)
+# print(name) 
+# name = 9
+# print(name)
 
 
 # create multipal variables 
-a,b,c = 1,2,4
-print(a,b,c)
+# a,b,c = 1,2,4
+# print(a,b,c)
 
-# same value 
-a=b=c=5
-print(a,b,c)
+# # same value 
+# a=b=c=5
+# print(a,b,c)
 
 
 # keywords and identifiers
 
 
-# user input
-fnum = input('enter number')
-snum = input('enter second number')
+# # user input
+# fnum = input('enter number')
+# snum = input('enter second number')
 
-print(fnum, snum)
-result = int(fnum) + int(snum)
-print('result : ',  result)
+# print(fnum, snum)
+# result = int(fnum) + int(snum)
+# print('result : ',  result)
 
 
