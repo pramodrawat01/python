@@ -177,10 +177,10 @@
 #     print(i)
 
 
-curr_population = 10000
-for i in range(10, 0 , -1) : 
-    print ( i , "th year - " , int(curr_population))
-    curr_population = curr_population / 1.1
+# curr_population = 10000
+# for i in range(10, 0 , -1) : 
+#     print ( i , "th year - " , int(curr_population))
+#     curr_population = curr_population / 1.1
 
 
 
@@ -189,3 +189,36 @@ for i in range(10, 0 , -1) :
 
 # for i in [2,3,5,6] : 
 #     print(i)
+
+
+
+
+# import keyword
+# import cmath
+# # print(keyword.kwlist)
+# # help("modules")
+
+
+# print('hi my name is {} and age is {}'.format('john', 43))
+# length of a gicen string
+# s = 'hello m'
+# length = 0
+# for i in s : 
+#     length += 1
+
+# print(length)
+
+# email = 'john@gmail.com'
+# result = email.split('@')
+# print(result[0], "is the username")
+# # print(email.index('@'))
+
+
+# remove a particular character from a string
+s = 'hello'
+ns = ''
+for i in s : 
+    if i != 'o':
+        ns = ns + i
+
+print(ns)

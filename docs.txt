@@ -1,0 +1,11 @@
+
+## this is handling the list of all the importents notes 
+
+
+
+
+# nested list comprehension
+#printing a 2d list
+print([ [i*j for i in range(1,4)] for j in range(1,4)])
+
+## this gives us flexibility to create even 4d or 5d list or tensors (which we will learn in ML later)

@@ -12,7 +12,7 @@
 # # indexing in 2D list (works both positive and negative)
 # ll = [4,6,3,6,[5,2,6]]
 
-# print( "2d indexing : ",ll[4][0])
+# print( "2d indexing : ",ll[4][0])/
 
 
 # slicing in list
@@ -89,3 +89,85 @@ L = [1,3,4,5]
 
 
 #Operation in list
+### min(), max(), count() , len, sorted
+
+### index, 
+# 
+# reverse, sort  - permanant change ( change the original list)
+# copy 
+
+
+
+# list comprehension - a powerful way to create list in python
+# create a list and store 1 to 10 in that
+# loop way
+# L = []
+# for i in range(1,11) : 
+#     L.append(i)
+
+# print(L)
+
+# # with the help of comprehension
+# l = [i for i in range(1,11)]              # single line code 
+# print(l)
+
+# # example 02
+# scaler multiplication to a vactor 
+# 3d vactor and cords are [2,3,4]
+# v = [2,3,4]
+# s = -3
+
+# print([s*i for i in v])
+
+# l = [3,4,5,6,7]
+# Newl = [i*i for i in l ] 
+# # [ 'expression' for 'item' in 'iterables' if 'condition' == true]
+# print(Newl)
+
+
+# print all the numebr divisible by 5 between 1 to 50
+# l = [i for i in range(1,50) if i%5 == 0]
+# print(l)
+
+# find languages which starts from letter 'p' 
+# languages = ['java', 'c++', 'python', 'c', 'php', 'javascript', 'rust']
+# print([lng for lng in languages if lng.startswith('p') ])
+
+
+# add new list from ny_fruits and items if the  the fruit exist in basket and also starts with 'a'
+# useing the nested if here
+# basket = ['apple', 'banana', 'cherry', 'guava','aaod']
+# my_fruits = ['apple', 'kiwi', 'grapes', 'banana']
+# l = [f for f in basket if f in basket if f.startswith('a') ]
+# print(l)
+
+
+# nested list comprehension
+#printing a 2d list
+# print([ [i*j for i in range(1,4)] for j in range(1,4)])
+
+## this gives us flexibility to create even 4d or 5d list or tensors (which we will learn in ML later)
+
+
+# cartesian products - list comprehension on 2 list together
+# means first element of L1 will multiply with first ele of L2, then second ele of L2 .. so on
+
+# L1=[1,2,3,4]
+# L2=[4,5,6,7]
+# print([i*j for i in L1 for j in L2])
+
+
+
+# 2 way to traverse a list
+
+
+
+## zip function 
+
+## add items of two lists indexwise
+L1 = [1,2,3,4]
+L2 = [-1,-2,-3,-4]
+
+# print(list((zip(L1, L2))))     - we will do the same with list comprehension
+print([ i+j for i,j in zip(L1,L2)])
+
