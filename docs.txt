@@ -1,6 +1,10 @@
 
 ## this is handling the list of all the importents notes 
 
+python - case sensitive, object oriented , interpreted, dynamically typed language
+
+types - number , string, boolean , 
+data structure - tuple () , set{},  list [], dictionary { key : value, key : value} 
 
 
 
@@ -9,3 +13,6 @@
 print([ [i*j for i in range(1,4)] for j in range(1,4)])
 
 ## this gives us flexibility to create even 4d or 5d list or tensors (which we will learn in ML later)
+
+
+# we have a concept called  "shadowing" - means if we create a variable as a build-in data-types, the local varible (eg - str = 'hello' ) will hold the room for now and the original 'str' will not work
