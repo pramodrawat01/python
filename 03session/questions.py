@@ -60,14 +60,14 @@
 #         print(i)
 
 
-# s = 'hello world'
-# print(s[5::-1])
+s = 'hello world'
+print(s[5::-1])
 
 
 # indexing 
 # positive indexing and negative indexing
-# s = 'hello world'
-# print(s[4])
+s = 'hello world'
+print(s[4::2])
 
 
 # # slicing

@@ -107,11 +107,11 @@
 
 
 # operations on set
-set1 = {1,2,3,4,5,6,7,}
-set2 = {9,8,7,6,5,4,3}
-print("set1 - ", set1)
-print('set2 - ', set2)
-print()
+# set1 = {1,2,3,4,5,6,7,}
+# set2 = {9,8,7,6,5,4,3}
+# print("set1 - ", set1)
+# print('set2 - ', set2)
+# print()
 
 # union       |        --- only store the unique elements
 # unionSet = (set1 | set2)
@@ -199,14 +199,142 @@ print()
 
 # set comprihension
 # square of each element between 1 to 10
-print({ i*i for i in range(1,11)})
+# print({ i*i for i in range(1,11)})
 
 
-# functions in set - add('add one item '), update('add multipal item at once')
+# # functions in set - add('add one item '), update('add multipal item at once')
+# set1.add(34)
+# set1.update([20,42,53,34])
+# print(set1)
+
+# feset = frozenset([4,3,5,6])
+# print(feset)
 
 
 
 
-#//------------------------------------------------------------------------------------------------------------------
+#//------------------------------------------------------------------------------------DICTIONARY----------------------------------------------
 
-# dictionary - 
+# dictionary -  mutable ,  ordered(after python 3.7 +++) , key-value pairs, key-immutable & unique , known as 'assosiative array' in other language, 
+
+# creation of dictionary
+# # empty dictionary
+# dist = {}               
+# print(type(dist))
+
+# 1D dictionary also Homogeneous 
+# dist1 = {
+#     'key1' : 'value1',
+#     'key2' : 'value2',
+# }
+# # Hetrogeneous dictionary
+# hetroDist = {
+#     'key1' : 'value1',
+#     34 : 45,
+#     (4,3,5) : [5,4,5],
+#     True : 'boolean'
+# }
+
+# # 2D dictionary - this also could be homogeneous / hetrogeneous
+# dist2D = {
+#     'key1' : 'value1',
+#     'key2' : {
+#         'subkey1' : 'val',
+#         23 : 'alksdjf'
+#     }
+# }
+
+# # dictionary creation with help of 'dist()' function
+# newDist = dict([('key', 'value'), (23 , 23), (True , 'true')])
+# print(newDist)
+# print('2d dictionary : ', dist2D)
+
+# ## Accessing items from dictionary
+# # using [] notation  - 
+# print(newDist[True])
+# # using .get() function
+# print(newDist.get(23))
+# # access from 2D dictionary
+# print("value from 2d dictionary : ",dist2D['key2']['subkey1'])
+
+
+
+# # adding a new key-value pair
+# newDist['newkey'] = 'new value'
+# print(newDist)
+
+
+# remove a key -value pair  //// .pop('key')       .popitem() -> remove last key-value pair        del('name of dict') -> delete whole dictionary
+#                                                   del my_dict(['key']) -> remove a particular key-value             clear('name of dict') -> empty the dictionary
+# newDist.pop('newkey')
+# newDist.popitem()
+# # del(newDist)
+# del newDist['key']
+
+# newDist.clear()
+# print(newDist)
+
+
+
+# edit a key -value pair
+# newDist['key'] = 'updated value'
+# print(newDist)
+
+
+
+
+
+    # DICTIONARY OPERATIONS--------------------------------------------
+# membership and iteration 
+# print(True in newDist)
+
+# iteration 
+# for i in newDist :
+#     print(i, ":", newDist[i])      # access values using - newDist[i]
+
+
+
+     # FUNCTIONS IN DICTIONARY--------------------------------------------
+# print('FUNCTIONS IN DICTIONARY : ')
+# print(len(newDist))
+# # sorted will only work in same data type 
+# print(sorted(dist1))
+# # min and max will also work in same way ( same data type )
+# print(min(dist1))
+# print(max(dist2D))
+
+# # items(), keys(), and values() -:
+# print(newDist.items())      # output - list of tuples of key-value pairs
+# print(newDist.keys())       # output - list of keys
+# print(newDist.values())         # output - list of values
+
+# # update - given dictionary ko new dictionary se update kr skte hai
+# d1 = {1 : 2, 3 : 4, 5 : 6}
+# d2 = {5 : 7, 8:9}
+# print(id(d2))
+# d1.update(d2)          # it updates the first dictionary(d1) / same as happens in set.update(set2)   ( union / update - both are mostly same in set)
+# print(d2)
+
+
+#             DICITIONARY COMPRIHENSION ------------------------------
+# { key : value for vars in iterable }
+# list of 10 numebr and their squars
+
+# distcompri = { (i, i*i) for i in range(1,11) }        # comprihension retunrns new dictionary
+# print(distcompri)
+
+# # create new dictionary using existing dictionary 
+# # multiply each value with 0.62
+# dist = {'first' : 1000, 'second' : 2000, 'third' : 3000, 'fourth' : 4000, 'fifth' : 5000}
+# print({ ( key, value*0.62) for (key, value) in dist.items()})
+
+# creating a dictionary using two list
+# list1 = ['sunday', 'monday', 'tuesday']
+# list2 = [20, 4,67]
+# print(list(zip(list1, list2)))
+# print('new dictionary : ', {(key,value) for (key, value) in zip(list1, list2)})
+
+
+# nested comprihesion
+# print table form 2, 3 and 4
+print({  i:{ (j ,  i*j) for j in range(1,11) } for i in range(2,5) })
