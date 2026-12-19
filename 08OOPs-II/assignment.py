@@ -141,13 +141,32 @@
 # Statement: Write a program that uses datetime module within a class. Enter manufacturing date and expiry date of the product. 
 # The program must display the years, months and days that are left for expiry.
 
+from datetime import date 
+from datetime import datetime
+
 class Expiry :
 
     def __init__(self, mfg, exp):
-        self.manufacturing = mfg
-        self.expirty = exp
+        self.manufacturing = datetime.strptime(mfg, "%Y-%m-%d").date()
+        self.expiry = datetime.strptime(exp, "%Y-%m-%d").date()
 
     def check_expiry(self):
-        
+        print(date.today())
+        # return datetime.date
+        print(self.manufacturing)
+        today = date.today()
+        if self.expiry < date.today() :
 
-        return
+            # product is already expired so calculate the expired days
+            return
+        else :
+            #check for how many days left before expiry
+            totalDays = self.expiry - date.today()
+            year = self.expiry.year - today.year
+            months = self.expiry.month - today.month
+            days= self.expiry.day - today.day
+            print("total days : ", totalDays)
+            print(year, "Year", months , "Month", days, "days")
+
+product = Expiry('2026-05-13', '2027-04-13')
+product.check_expiry()
