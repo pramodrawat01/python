@@ -214,31 +214,179 @@
 # 5 - Hybrid inheritance - ( this can have any of these inheritance above )
 
 # Multileve inheritance -
-class User :
-    def __init__(self):
-        self.name = ''
+# class User :
+#     def __init__(self):
+#         self.name = ''
 
-    def login(self):
-        print('login')
+#     def login(self):
+#         print('login')
 
-class SuperAdmin(User) :
-    def __init__(self):
-        self.name = ''
+# class SuperAdmin(User) :
+#     def __init__(self):
+#         self.name = ''
 
-    def signup(self):
-        print('signup')
+#     def signup(self):
+#         print('signup')
 
-    print('inside super admin')
+#     print('inside super admin')
     
 
-class Admin(SuperAdmin):
-    def __init__(self,name):
-        self.name = name
-    print('inside admin')
+# class Admin(SuperAdmin):
+#     def __init__(self,name):
+#         self.name = name
+#     print('inside admin')
     
 
-superad = SuperAdmin()
-superad.login()
+# superad = SuperAdmin()
+# superad.login()
 
-ad = Admin('john')
-ad.signup()
+# ad = Admin('john')
+# ad.signup()
+
+
+### ------ Hierarchical inheritance - ---------------( one parent ------>>>> many child)
+
+# class User :
+#     u_email = 'uemail@gmail.com'
+#     u_pass = 'password'
+#     def __init__(self,  email, password, role):
+#         self.__email = email
+#         self.__password = password
+#         self.__role = role
+
+#     def login(self):
+#         if User.u_email == self.__email and User.u_pass == self.__password :
+#             print('login successfull')
+#         else :
+#             print('wrong cradentials')
+
+#     def show_details(self):
+#         print('Email : ', self.__email)
+#         print('Role : ', self.__role)
+
+# class Teacher(User) :
+
+#     def __init__(self,role, email,password):
+#         super().__init__(email,password, role)
+
+#     def instructor_login(self):
+#         super().login()
+
+# class Student(User):
+
+#     def __init__(self,role, email, password, stdid):
+#         super().__init__(email, password, role)
+#         self.__student_id = stdid
+
+#     def student_login(self):
+#         super().login()
+
+#     def show_std_details(self):
+#         super().show_details()
+#         print('Student Id : ', self.__student_id)
+
+# teacher1 = Teacher('teacher' , 'uemail@gmail.com', 'password')
+# teacher1.instructor_login()
+# teacher1.show_details()
+
+# print('\n Now student login -: ')
+# student1 = Student('student', 'uemail@gmail.com', 'password', 'TGR0011')
+# student1.student_login()
+# student1.show_std_details()
+
+
+
+
+
+# #####------------------- Multipal Inheritance : multipal parents ---> single child (one child inheriting from multipal parents)
+# class Hardware :
+#     def __init__(self, body, chips):
+#         self.__body = body
+#         self.__chips = chips
+
+#     def purchase_hardware(self):
+#         print('purchased hardware from nvidia')
+
+# # in this case Hardware class has more MRO(method resolution order)
+# # that's why it used the purchase_software() method from Hardware class not Software class
+# # if this method never existed in hardware class then method in software class excutes always
+#     def purchase_software(self):
+#         print('purchased software from nvidia as well')
+
+
+# class Software :
+#     def __init__(self, os, apps):
+#         self.__os = os
+#         self.__apps = apps
+
+#     def purchase_software(self):
+#             print('purchased software microsoft')
+
+
+# class Phone(Hardware, Software):
+#     def __init__(self):
+#         self._brand = 'myPhone'
+
+
+# myphone = Phone()
+# myphone.purchase_hardware()
+# myphone.purchase_software()
+
+
+
+
+#?------------------------- DIMAND PROBLEM -----------------------------
+# https://stackoverflow.com/questions/56361048/what-is-the-diamond-problem-in-python-and-why-its-not-appear-in-python2
+
+# Source - https://stackoverflow.com/a/56361278
+# Posted by gmds, modified by community. See post 'Timeline' for change history
+# Retrieved 2026-12-22, License - CC BY-SA 4.0
+
+# class A:
+#     def do_thing(self):
+#         print('From A')
+
+# class B(A):
+#     def do_thing(self):
+#         print('From B')
+
+# class C(A):
+#     def do_thing(self):
+#         print('From C')
+
+# class D(B, C):
+#     pass
+
+# d = D()
+# d.do_thing()       # this will print "From B" because of MRO ( who ever comes first, runs )
+
+
+# #?---------------
+# class A:
+
+#     def m1(self):
+#         return 20
+
+# class B(A):
+
+#     def m1(self):
+#         val=super().m1()+30
+#         return val
+
+# class C(B):
+  
+#     def m1(self):
+#         val=self.m1()+20   ## if this self. would be - super(). then the answer would be 70 without any answer
+#         return val
+# obj=C()
+# print(obj.m1())
+
+
+#?--------------//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+#!--------------------/////////////////////////////---------Polymorphism----------/////////////////////////////-----------------------
+# (Having multipal phases / behavie differently in different situations)
+
+# it contains 3 concepts -: 
+# 01 -  Method Overriding
+# 02 -  Method Overloading
+# 03 -  Operator Overloading
