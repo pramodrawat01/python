@@ -390,3 +390,17 @@
 # 01 -  Method Overriding
 # 02 -  Method Overloading
 # 03 -  Operator Overloading
+
+# 02 this is how we handle method overloading in python (as python does not support method overloading )
+class Shape:
+
+  def area(self,a,b=0):
+    if b == 0:
+      return 3.14*a*a
+    else:
+      return a*b
+
+s = Shape()
+
+print(s.area(2))
+print(s.area(3,4))
